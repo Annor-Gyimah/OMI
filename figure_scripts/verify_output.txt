@@ -1,0 +1,155 @@
+== 1. WINDAGE small alpha, full record and 5-day restarts
+  alpha 0.0000 th  0  D1 mean 82.2 (31.9 d)  D2 mean 67.7 (43.6 d)
+  alpha 0.0025 th  0  D1 mean 91.4 (31.9 d)  D2 mean 67.4 (43.6 d)
+  alpha 0.0025 th 10  D1 mean 88.7 (31.9 d)  D2 mean 66.4 (43.6 d)
+  alpha 0.0025 th 15  D1 mean 87.3 (31.9 d)  D2 mean 62.8 (43.6 d)
+  alpha 0.0050 th  0  D1 mean 124.4 (31.9 d)  D2 mean 56.4 (32.0 d)
+  alpha 0.0050 th 10  D1 mean 115.8 (31.9 d)  D2 mean 77.8 (43.6 d)
+  alpha 0.0050 th 15  D1 mean 108.0 (31.9 d)  D2 mean 90.4 (43.6 d)
+  alpha 0.0075 th  0  D1 mean 53.6 (17.8 d)  D2 mean 81.7 (13.5 d)
+  restart alpha 0.0025 th 0 D1 over 5.0 d: sep0 20.5 mean 114.6 -> 128.8 (+12%), end 197.0 -> 238.7
+  restart alpha 0.0025 th 0 D2 over 5.0 d: sep0 55.4 mean 112.7 -> 38.2 (-66%), end 125.2 -> 49.4
+  restart alpha 0.0050 th 0 D1 over 5.0 d: sep0 24.4 mean 142.2 -> 129.0 (-9%), end 249.2 -> 234.6
+  restart alpha 0.0050 th 0 D2 over 5.0 d: sep0 63.3 mean 121.9 -> 41.0 (-66%), end 132.4 -> 53.4
+  restart alpha 0.0050 th 10 D1 over 5.0 d: sep0 20.4 mean 135.7 -> 128.1 (-6%), end 240.1 -> 239.3
+  restart alpha 0.0050 th 10 D2 over 5.0 d: sep0 64.1 mean 123.4 -> 42.0 (-66%), end 134.9 -> 55.4
+== 2. TRACK FACTS
+  D1 n 2083 2025-08-02 17:00:14 -> 2025-09-03 14:00:16 (31.9 d) start (5.21,0.22) lon 0.22-5.27 lat 4.23-6.18 depth 33.2-2866, hours<50m 0
+     interval changes [('2025-08-02 15:00:00', 5), ('2025-08-03 09:00:00', 9), ('2025-08-14 21:00:00', 110), ('2025-08-15 00:00:00', 120), ('2025-08-29 09:00:00', 124), ('2025-08-29 12:00:00', 119), ('2025-08-29 21:00:00', 241), ('2025-08-30 00:00:00', 120)] volts 12.0 11.0
+     fixes up to 14 Aug 20:30: 1847 of 2083
+  D2 n 2212 2025-08-02 18:01:50 -> 2025-09-15 08:00:39 (43.6 d) start (5.43,0.17) lon 0.17-4.85 lat 5.40-6.14 depth 13.5-2190, hours<50m 0
+     interval changes [('2025-08-02 18:00:00', 5), ('2025-08-03 09:00:00', 9), ('2025-08-14 21:00:00', 112), ('2025-08-15 00:00:00', 119), ('2025-08-23 12:00:00', 119), ('2025-08-25 18:00:00', 119)] volts 12.5 11.5
+     fixes up to 14 Aug 20:30: 1834 of 2212
+  D1 lat 15-18 Aug range 5.7778 5.8518 min 4.2339 2025-08-28 20:01:20
+== 3. SEPARATION
+  D1 {6: 3.5, 12: 4.3, 24: 3.8, 48: 12.3, 72: 16.7}
+     peaks: [('2025-08-11 16:00', 9.0, 76.9), ('2025-08-20 02:00', 17.4, 161.5), ('2025-08-27 00:00', 24.3, 136.9)]
+     lows: [('2025-08-14 12:00', 11.8, 21.2), ('2025-08-23 20:00', 21.1, 91.1), ('2025-09-01 02:00', 29.4, 77.9)]
+     after max: min 77.9 max 161.5; D1 range after day 18 77.9-149.7; end 133.7
+  D2 {6: 3.1, 12: 6.4, 24: 10.8, 48: 14.9, 72: 26.8}
+     peaks: [('2025-08-09 18:01', 7.0, 123.7), ('2025-08-30 08:01', 27.6, 146.2), ('2025-09-08 12:01', 36.8, 68.8)]
+     lows: [('2025-08-17 10:01', 14.7, 10.5), ('2025-08-24 02:01', 21.3, 72.8), ('2025-08-28 00:01', 25.2, 90.5), ('2025-09-06 04:01', 34.4, 60.0), ('2025-09-13 06:01', 41.5, 4.1)]
+     after max: min 4.1 max 146.2; D1 range after day 18 4.1-146.2; end 39.2
+== 4. INTER-DRIFTER
+  obs 16.9-174.5 model 4.1-43.5, model in 20-40: 82%
+== 5. RATES
+  D1 peak 0.410 m/s at 2025-08-15 20:00:14 (5.87N 2.99E) min -0.39
+      2025-08-14 16:40:17 0.288 m/s pct 89
+      2025-08-14 17:00:19 0.288 m/s pct 89
+      2025-08-14 18:10:18 0.288 m/s pct 89
+     windage run peak 0.472 at 2025-08-14 18:00:14; [('14 16:40', 0.47), ('14 18:10', 0.472)]
+     instantaneous 1-99% -2.1..1.0 extremes -2.6 1.4
+     |rate| west of 2.5E 0.100 east 0.206
+  D2 peak 0.404 m/s at 2025-08-07 19:01:50 (5.65N 0.60E) min -0.31
+      2025-08-06 10:30:15 0.311 m/s pct 92
+      2025-08-06 19:30:17 0.325 m/s pct 95
+      2025-08-06 21:30:16 0.325 m/s pct 94
+      2025-08-08 10:00:15 0.297 m/s pct 92
+     windage run peak 0.389 at 2025-08-06 00:01:50; [('06 10:30', 0.378), ('06 19:30', 0.385), ('06 21:30', 0.382), ('08 10:00', 0.281)]
+     instantaneous 1-99% -1.3..1.7 extremes -1.5 2.1
+     |rate| west of 2.5E 0.174 east 0.140
+== 6. SPEED AND HEADING
+  D1 speeds 0.35 0.24 frac>0 69% heading diff median 25; daily-mean diff -0.19..0.42
+  D2 speeds 0.25 0.23 frac>0 53% heading diff median 46; daily-mean diff -0.38..0.44
+== 7. EVENT WINDOWS: drifter vs CMEMS at drifter; wind
+  D1 obs speed 0.25 (0.14-0.41) model 0.28 (0.09-0.40); heading diff median 127 IQR 102-153
+     wind 5.9-7.8 m/s from 223-255, max hourly change 0.46; angle median 75 IQR 52-96
+       08-13 18:00 (6.12N 2.70E) drifter u,v -0.04 -0.15 | model -0.08 +0.03
+       08-13 21:00 (6.11N 2.70E) drifter u,v +0.00 -0.22 | model -0.14 +0.01
+       08-14 00:00 (6.09N 2.71E) drifter u,v +0.05 -0.21 | model -0.20 -0.02
+       08-14 03:00 (6.07N 2.71E) drifter u,v +0.00 -0.18 | model -0.21 -0.03
+       08-14 06:00 (6.05N 2.71E) drifter u,v +0.08 -0.12 | model -0.23 -0.03
+       08-14 09:00 (6.04N 2.72E) drifter u,v +0.10 -0.12 | model -0.26 -0.02
+       08-14 12:00 (6.03N 2.73E) drifter u,v +0.10 -0.14 | model -0.29 +0.01
+       08-14 15:00 (6.02N 2.74E) drifter u,v +0.16 -0.14 | model -0.32 +0.02
+       08-14 18:00 (6.00N 2.76E) drifter u,v +0.29 -0.09 | model -0.38 +0.03
+       08-14 21:00 (6.00N 2.80E) drifter u,v +0.37 -0.02 | model -0.39 +0.03
+       08-15 00:00 (6.00N 2.83E) drifter u,v +0.31 -0.05 | model -0.38 +0.03
+       08-15 03:00 (5.99N 2.86E) drifter u,v +0.21 -0.15 | model -0.33 +0.01
+       08-15 06:00 (5.98N 2.88E) drifter u,v +0.22 -0.06 | model -0.31 -0.04
+       08-15 09:00 (5.97N 2.90E) drifter u,v +0.24 -0.16 | model -0.29 -0.09
+       08-15 12:00 (5.95N 2.92E) drifter u,v +0.29 -0.25 | model -0.28 -0.13
+       08-15 15:00 (5.92N 2.95E) drifter u,v +0.29 -0.28 | model -0.27 -0.14
+  D2 obs speed 0.15 (0.06-0.28) model 0.24 (0.20-0.32); heading diff median 56 IQR 42-69
+     wind 4.0-7.2 m/s from 208-240, max hourly change 0.86; angle median 24 IQR 16-32
+       08-05 20:00 (5.45N 0.50E) drifter u,v +0.07 +0.09 | model +0.24 +0.04
+       08-05 23:00 (5.46N 0.51E) drifter u,v +0.01 +0.06 | model +0.24 +0.01
+       08-06 02:00 (5.47N 0.51E) drifter u,v +0.04 +0.10 | model +0.23 -0.00
+       08-06 05:00 (5.48N 0.51E) drifter u,v -0.02 +0.10 | model +0.21 -0.01
+       08-06 08:00 (5.49N 0.51E) drifter u,v +0.05 +0.13 | model +0.20 -0.02
+       08-06 11:00 (5.50N 0.52E) drifter u,v +0.08 +0.06 | model +0.22 -0.03
+       08-06 14:00 (5.50N 0.53E) drifter u,v +0.11 +0.08 | model +0.23 -0.00
+       08-06 17:00 (5.52N 0.54E) drifter u,v +0.11 +0.23 | model +0.22 +0.03
+       08-06 20:00 (5.53N 0.54E) drifter u,v +0.02 +0.08 | model +0.22 +0.04
+       08-06 23:00 (5.54N 0.55E) drifter u,v +0.01 +0.15 | model +0.20 +0.05
+       08-07 02:00 (5.57N 0.55E) drifter u,v +0.09 +0.23 | model +0.19 +0.06
+       08-07 05:00 (5.58N 0.56E) drifter u,v +0.12 +0.13 | model +0.19 +0.07
+       08-07 08:00 (5.59N 0.57E) drifter u,v +0.04 +0.13 | model +0.22 +0.07
+       08-07 11:00 (5.61N 0.57E) drifter u,v +0.09 +0.14 | model +0.26 +0.06
+       08-07 14:00 (5.62N 0.59E) drifter u,v +0.15 +0.17 | model +0.30 +0.06
+       08-07 17:00 (5.64N 0.60E) drifter u,v +0.09 +0.17 | model +0.31 +0.07
+  shear profile at 14 Aug 17:00, u averaged 2.5-3.0E by lat, and at 2.755E
+     5.50  +0.74  +0.75
+     5.55  +0.65  +0.65
+     5.60  +0.55  +0.55
+     5.65  +0.46  +0.46
+     5.70  +0.39  +0.39
+     5.75  +0.32  +0.32
+     5.80  +0.23  +0.25
+     5.85  +0.13  +0.17
+     5.90  -0.00  +0.04
+     5.95  -0.14  -0.14
+     6.00  -0.27  -0.36
+     6.05  -0.34  -0.40
+     6.10  -0.37  -0.41
+     6.15  -0.33  -0.37
+     6.20  -0.27  -0.32
+     6.25  -0.20  -0.27
+     6.30  -0.15  -0.20
+  D2 +-0.1deg: u 0.16-0.33 speed 0.16-0.35
+== 8. DEPTH CLUSTERS
+  D1 currents n 41 depth 864-2346 rate 0.33-1.42 first 2025-08-14 01:00:14 z 864 r 0.33; last 2025-08-15 17:00:14 z 2346 r 1.42
+  D1 windage n 27 depth 445-1601 rate 1.09-1.70 first 2025-08-13 18:00:14 z 445 r 1.09; last 2025-08-14 20:00:14 z 1556 r 1.68
+     currents: hours in <50 m 4, mean rate -0.18, share >0.3 km/h 0%; <200 m share >0.3: 30%
+  D2 currents n 48 depth 33-1721 rate 0.89-1.45 first 2025-08-05 20:01:50 z 1721 r 0.89; last 2025-08-07 19:01:50 z 33 r 1.45
+  D2 windage n 48 depth 33-1721 rate 1.32-1.40 first 2025-08-05 20:01:50 z 1721 r 1.37; last 2025-08-07 19:01:50 z 33 r 1.34
+     currents: hours in <50 m 185, mean rate 0.09, share >0.3 km/h 31%; <200 m share >0.3: 23%
+== 9. FRONT AND SHELF
+   0 start (2.3,5.9) min 4.50 at 2025-08-29 23:00:00 end 2025-09-16 23:00:00 (5.01,5.30)
+   1 start (2.3,6.1) min 4.93 at 2025-08-29 19:00:00 end 2025-09-16 23:00:00 (4.73,5.54)
+   2 start (2.5,5.9) min 4.50 at 2025-08-29 23:00:00 end 2025-09-16 23:00:00 (4.72,5.23)
+   3 start (2.5,6.1) min 5.78 at 2025-08-30 07:00:00 end 2025-09-16 23:00:00 (3.95,6.04)
+   4 start (2.7,5.9) min 4.09 at 2025-08-29 18:00:00 end 2025-09-16 23:00:00 (5.19,4.83)
+   5 start (2.7,6.1) min 6.07 at 2025-08-10 17:00:00 end 2025-08-14 19:00:00 (2.53,6.33)
+   6 start (2.9,5.9) min 4.09 at 2025-08-29 18:00:00 end 2025-09-16 23:00:00 (5.19,4.82)
+   7 start (2.9,6.1) min 6.09 at 2025-08-10 10:00:00 end 2025-08-13 02:00:00 (2.68,6.33)
+   deploy_1 start (0.2,5.2) min 4.43 at 2025-08-29 22:00:14 end 2025-09-03 15:00:14 (4.04,4.79)
+   deploy_2 start (0.2,5.4) min 4.68 at 2025-08-29 23:01:50 end 2025-09-15 08:01:50 (4.75,5.63)
+   shelf 0 lon rng 0.58 lat rng 1.10 net 46.5 path 244 SI 0.19 speed 0.20
+   shelf 1 lon rng 1.26 lat rng 1.16 net 89.0 path 322 SI 0.28 speed 0.27
+   shelf 2 lon rng 0.34 lat rng 0.36 net 35.8 path 88 SI 0.41 speed 0.07
+   shelf 3 lon rng 0.51 lat rng 0.67 net 26.7 path 167 SI 0.16 speed 0.14
+   shelf 4 lon rng 1.04 lat rng 1.29 net 79.4 path 309 SI 0.26 speed 0.26
+   shelf 5 lon rng 0.90 lat rng 1.12 net 44.1 path 295 SI 0.15 speed 0.24
+   shelf 6 lon rng 1.19 lat rng 0.91 net 63.7 path 287 SI 0.22 speed 0.24
+   shelf 7 lon rng 0.15 lat rng 0.16 net 10.9 path 55 SI 0.20 speed 0.05
+   shelf 8 lon rng 0.78 lat rng 0.91 net 66.7 path 207 SI 0.32 speed 0.17
+   shelf 9 lon rng 0.53 lat rng 1.17 net 45.8 path 254 SI 0.18 speed 0.21
+   D2 observed 2-hourly speed 26 Aug on: 0.02-0.80 mean 0.25; lon 4.30-4.80 lat 5.42-6.14
+   D2 observed same 14 d: net 72 path 268 SI 0.27 mean speed 0.22 lon rng 0.63 lat rng 0.63
+   D2 speed_ms column 26 Aug on, 4.3-4.8E: 0.02-0.80
+== 10. VELOCITY DIFFERENCE AT DRIFTER, 24 h after restart; overall rates in shallow water
+  D1 mean |dV| 0.61 m/s, mean vector diff (0.59, -0.10), model u range -0.39..-0.26, drifter u 0.20..0.37 v -0.35..-0.02
+     +-24 h model u at drifter: -0.39..-0.08
+     depth all: 742 h, >0.3 km/h 49%
+     depth <50: 4 h, >0.3 km/h 0%
+     depth <200: 153 h, >0.3 km/h 30%
+     depth >=200: 589 h, >0.3 km/h 53%
+  D2 mean |dV| 0.19 m/s, mean vector diff (-0.17, 0.09), model u range 0.19..0.31, drifter u 0.01..0.15 v 0.10..0.27
+     +-24 h model u at drifter: 0.19..0.31
+     depth all: 1022 h, >0.3 km/h 35%
+     depth <50: 185 h, >0.3 km/h 31%
+     depth <200: 445 h, >0.3 km/h 23%
+     depth >=200: 577 h, >0.3 km/h 44%
+  Euler D1 hourly mean 82.62 vs RK4 82.20
+  Euler D2 hourly mean 67.66 vs RK4 67.74

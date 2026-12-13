@@ -1,0 +1,67 @@
+# ---------------------------------------------------------------
+# Credentials and local tool settings (never commit)
+# ---------------------------------------------------------------
+.cdsapirc
+.claude/
+.env
+*.env
+
+# ---------------------------------------------------------------
+# Unpublished manuscript, reviews, correspondence, reports
+# ---------------------------------------------------------------
+manuscript*.docx
+manuscript*.pdf
+Prof. Eric Edit/
+FEEDBACK FROM PROF. ERIC/
+EMAIL_MESSAGES.md
+email*.txt
+Claude code handoff.md
+Explanation.md
+Project report.docx
+Presentation Script*
+*Progress_Report*
+OMI_Presentation*.pptx
+Diagnose_mod_vs_obs_currents_near_the_14_Aug_Drifter_1_event.pdf
+# scripts that edit or audit the manuscript text
+figure_scripts/edit_manuscript*.py
+figure_scripts/audit_manuscript.py
+figure_scripts/drafts/
+
+# ---------------------------------------------------------------
+# Third-party data (large; download from the providers, see README)
+# CMEMS currents and salinity, ERA5 winds, GEBCO bathymetry
+# ---------------------------------------------------------------
+*.nc
+*.tif
+*.tiff
+cmems_dl/
+GEBCO_Grid_*.pdf
+
+# ---------------------------------------------------------------
+# Old, superseded or rejected figures and backups
+# ---------------------------------------------------------------
+figures/
+REJECTED_FIGURES/
+_pre_era5_backup_newQ1/
+_pre_rerun_backup_newQ1/
+*BACKUP*
+*backup*
+*.PRE_*
+
+# ---------------------------------------------------------------
+# Scratch and temporary files
+# ---------------------------------------------------------------
+TEST.ipynb
+temp_notebook_preview.txt
+~$*
+*.tmp
+*.pkl
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Final paper figures: public with the paper, not before
+MODIFIED FIGURES/

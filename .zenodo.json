@@ -1,0 +1,27 @@
+{
+  "title": "Surface drifter trajectories and Lagrangian model analysis, northern Gulf of Guinea, August-September 2025",
+  "upload_type": "dataset",
+  "description": "<p>GPS tracks of two MicroStar surface drifters (about 1 m depth) deployed off Accra, Ghana, on 2 August 2025, which drifted east towards the Niger Delta until 3 and 15 September 2025. The record includes the raw and analysed data, and the code and model outputs used to compare the tracks with trajectories computed from the Copernicus Marine Service 1/12 degree global analysis-forecast currents. The drifters were deployed with the Ocean Margins Initiative (OMI) project, funded by Schmidt Sciences and carried out with the University of Ghana. Data and model outputs: CC BY 4.0. Code: MIT licence.</p>",
+  "creators": [
+    {
+      "name": "Annor, Emmanuel Gyimah",
+      "affiliation": "Department of Meteorology and Climate Science, Kwame Nkrumah University of Science and Technology (KNUST), Kumasi, Ghana"
+    },
+    {
+      "name": "D'Asaro, Eric A.",
+      "affiliation": "Applied Physics Laboratory and School of Oceanography, University of Washington, Seattle, WA, USA"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "surface drifters",
+    "Lagrangian modelling",
+    "Gulf of Guinea",
+    "Guinea Current",
+    "Niger Delta",
+    "CMEMS",
+    "trajectory prediction",
+    "ocean model evaluation"
+  ]
+}
